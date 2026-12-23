@@ -1,7 +1,8 @@
 {
-  "version": "1.4.2",
-  "url": "https://github.com/mohamed-a-radwan-eg/reelmaker/releases/download/v1.4.2/ReelMaker-Core.zip",
-  "sha256": "4ec21fd939bb72587cc08966a25119218d956e1060588d0105a098cc17b4e96a",
-  "notes_ar": "إصلاح فحص التحديثات: البرنامج يجلب ملف التحديثات دائماً بنسخة طازجة دون كاش فلا يفوته أي إصدار جديد، مع رسائل أوضح عند تعذر الاتصال. كل مزايا 1.4.1 كما هي، وخلفياتك وإعداداتك ومشاريعك لا تُمس.",
-  "min_version": "1.1.0"
+  "version": "1.4.3-preview",
+  "url": "https://github.com/mohamed-a-radwan-eg/reelmaker/releases/download/v1.4.3-preview/ReelMaker-Core.zip",
+  "sha256": "0625306878da866d60a149bc47ebe5157d7d391652bac78b762dd726c522ae39",
+  "notes_ar": "معاينة .NET 10 LTS (2026-12-23): محرك مدعوم حتى نوفمبر 2028 بعد انتهاء دعم .NET 8، وكتابة الإهداء الخاص لم تعد تعيد رسم المعاينة مع كل حرف. للاختبار على جهازك أولاً — خلفياتك وإعداداتك ومشاريعك لا تُمس.",
+  "min_version": "1.1.0",
+  "preRelease": true
 }
